@@ -6,6 +6,6 @@
 
 
 * Instructor Linkedin Profile - Engineering Leader| Cloud solution Architect | Author | Certified Trainer
-
+<p>
 <img src="https://github.com/user-attachments/assets/b61f0059-6dc6-42d9-8859-2101b5415658" width=10% height=10%></img>
-
+</p>
